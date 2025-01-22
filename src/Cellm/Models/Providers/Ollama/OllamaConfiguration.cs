@@ -8,5 +8,5 @@ internal class OllamaConfiguration : IProviderConfiguration
 
     public string DefaultModel { get; init; } = string.Empty;
 
-    public bool EnableServer { get; init; } = false;
+    public List<string> Models { get; init; } = new();
 }
