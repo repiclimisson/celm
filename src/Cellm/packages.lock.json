@@ -4,12 +4,12 @@
     "net9.0-windows7.0": {
       "Anthropic.SDK": {
         "type": "Direct",
-        "requested": "[5.4.3, )",
-        "resolved": "5.4.3",
-        "contentHash": "v2v73J4YYH+d8OMotE+XzXee139+aSjZ/bcMl6aFjyVOEJ5suLkaoqlYFfa4Igi+VSzFYgeRY5sAFq638U7j0w==",
+        "requested": "[5.8.0, )",
+        "resolved": "5.8.0",
+        "contentHash": "lytLfeuhfmBUlj0+NI3/N4h8/XJT5sFVxYxw7dE6f3fNhpgW0bGKg3yffufDgvlQqGViHBHzvD/RAKJAcjdG+g==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
-          "Microsoft.Extensions.AI.Abstractions": "9.7.0"
+          "Microsoft.Extensions.AI.Abstractions": "9.10.1"
         }
       },
       "AWSSDK.Extensions.Bedrock.MEAI": {
@@ -64,9 +64,9 @@
       },
       "Microsoft.Extensions.AI.Abstractions": {
         "type": "Direct",
-        "requested": "[9.9.0, )",
-        "resolved": "9.9.0",
-        "contentHash": "wzE8iwSl/I+oHf4hgMhwTL+6kOYqFaAGIUt1gp9SrYUgTs48KrDbgJMtL4jbuYt6gFLXXOMcVSiGNqHEdyLoBg=="
+        "requested": "[9.10.1, )",
+        "resolved": "9.10.1",
+        "contentHash": "e31P/WT7Pgx/9P6HNBUGEO0v9XyuZj6Dbekz4XeaP6v4GQ7jK1AllBiNTu1k2zx2x6upSeAmA6sRp6C2BgmMwQ=="
       },
       "Microsoft.Extensions.AI.AzureAIInference": {
         "type": "Direct",
